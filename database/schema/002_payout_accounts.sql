@@ -8,4 +8,4 @@ ALTER TABLE payout_registrations ADD COLUMN notes TEXT;
 
 -- Operator seed (logical; may be applied as upsert in app code)
 -- github_user_id=121771985 method=eni_pagamentos status=active
--- widget_url=https://calhegasmorais.pt/pagamentos
+-- widget_url=https://spencer-morais.pt/pagamentos
