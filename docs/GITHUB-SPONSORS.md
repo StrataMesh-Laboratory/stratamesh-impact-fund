@@ -16,7 +16,7 @@ Organisation Sponsors therefore uses the **same payout / tax account data** as t
 GitHub staff review org profiles even when banking matches an already-approved personal listing. Until `isPublic: true` on the org:
 
 - Prefer **https://github.com/sponsors/amcmorais** for grants
-- Or **https://calhegasmorais.pt/pagamentos** (ENI EUR rail)
+- Or **https://spencer-morais.pt/pagamentos** (ENI EUR rail)
 - Fund API: `GET /api/v1/sponsors` → `organization.pending: true`
 
 When staff approves, GraphQL flips `isPublic` and the Fund prefers the org URL automatically. Then set:
