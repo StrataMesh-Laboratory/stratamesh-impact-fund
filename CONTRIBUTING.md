@@ -35,4 +35,4 @@ Unless noted otherwise, contributions are under the repository’s licence (MIT 
 
 ## Conduct
 
-Be precise, technical, and respectful. No harassment. Security-sensitive reports: prefer private contact to the operator (`geral@eni.spencer-morais.pt`) before public issues when disclosure could harm the node.
+Be precise, technical, and respectful. No harassment. Security-sensitive reports: prefer private contact to the operator (`geral@eni.calhegasmorais.pt`) before public issues when disclosure could harm the node.

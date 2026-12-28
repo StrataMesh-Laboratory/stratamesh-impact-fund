@@ -7,7 +7,7 @@
 3. **Problem stays open** until grantee(s) `/accept` and deliver against **objective metrics** in the issue body.
 4. **Rails (today)**
    - [GitHub Sponsors](https://github.com/sponsors/amcmorais) — preferred when listing is active (onboarding at github.com/sponsors).
-   - [ENI /pagamentos](https://spencer-morais.pt/pagamentos) — EUR bank instruction **already live**.
+   - [ENI /pagamentos](https://calhegasmorais.pt/pagamentos) — EUR bank instruction **already live**.
    - Repo [FUNDING.yml](../.github/FUNDING.yml) — Sponsors login + Fund + ENI links on every Sponsor button surface.
 
 ## Fund surfaces
