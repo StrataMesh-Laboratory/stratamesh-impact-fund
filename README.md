@@ -1,6 +1,6 @@
 # StrataMesh Impact Fund
 
-**Live:** [node.spencer-morais.pt/fund](https://node.spencer-morais.pt/fund/)  
+**Live:** [node.spencer-morais.pt/fund](https://node.spencer-morais.pt/fund/)<br>
 **Operator entity:** [AMCM ENI](https://github.com/amcmorais/amcm-eni)  
 **Laboratory:** [StrataMesh-Laboratory](https://github.com/StrataMesh-Laboratory)
 

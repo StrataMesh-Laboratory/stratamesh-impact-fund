@@ -81,7 +81,7 @@ Optional later: SHA-256 → Merkle root → optional StrataMesh anchor.
 
 ## Stack (lab deployment)
 
-Aligned with Calhegas Morais environment where practical:
+Aligned with Spencer-Morais Node environment where practical:
 
 | Concern | Choice |
 |---------|--------|
