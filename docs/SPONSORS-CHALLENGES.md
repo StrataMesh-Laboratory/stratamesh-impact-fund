@@ -1,14 +1,6 @@
-# Impact Fund × GitHub Sponsors (operational today)
+# Impact Fund × GitHub Sponsors — historical grant design and institutional posture
 
-## Model
-
-1. **Stratification** — capital is expressed as **open challenges** (GitHub Issues with label `impact-challenge`).
-2. **Grantor chooses** which problem to fund (issue + rail).
-3. **Problem stays open** until grantee(s) `/accept` and deliver against **objective metrics** in the issue body.
-4. **Rails (today)**
-   - [GitHub Sponsors](https://github.com/sponsors/amcmorais) — preferred when listing is active (onboarding at github.com/sponsors).
-   - [ENI /pagamentos](https://node.spencer-morais.pt/pagamentos) — EUR bank instruction **already live**.
-   - Repo [FUNDING.yml](../.github/FUNDING.yml) — Sponsors login + Fund + ENI links on every Sponsor button surface.
+StrataMesh is non-commercial; no payment solicitation is represented as an ISM offer. Existing historical registration and beneficiary data are not reassigned. Challenges remain open research problems with objective metrics.
 
 ## Fund surfaces
 
@@ -17,7 +9,7 @@
 
 ## Agreement
 
-Metrics checklists live on the Issue. Label `metrics-agreed` when grantor and grantee lock criteria. Close issue when metrics pass; release grant via the same rail used to fund.
+Metrics checklists remain evidence on issues. `metrics-agreed` is about research acceptance criteria, not funding. Existing verified obligations and any separately authorised grant or release are unaffected.
 
 
 ## Honest envelope (not treasury)
@@ -27,7 +19,7 @@ V0 has **no deposited, pledged, or reserved EUR**. The Orçamento column on http
 Rules:
 
 1. Default public state: `0 — no current funding yet`.
-2. Issue body must include `## Funded` / `false` until a grantor deposits on a rail **and** links a receipt.
+2. Issue body must include `## Funded` / `false` unless supported by actual, independently verified funding receipts; historical deposits/receipts remain evidence.
 3. A bare integer in `## Budget envelope (EUR)` (the 150 incident) is **withheld**. The worker renders `0 · sem financiamento` / `0 · no current funding yet`.
 4. `metrics-agreed` is about acceptance criteria, not cash. Do not treat a placeholder envelope as funded.
 

@@ -2,7 +2,7 @@
 
 **Open contribution is welcome.** Canonical code lives under [`StrataMesh-Laboratory`](https://github.com/StrataMesh-Laboratory).
 
-`@amcmorais` is **one contributor** (and org admin / reference-node operator via AMCM ENI). Reviews and merges are organisation work, not a personal mainline.
+`@amcmorais` is **one contributor** (and organisation administrator; not a legal or commercial operator). Reviews and merges are organisation work, not a personal mainline.
 
 ## Where to contribute
 
@@ -11,7 +11,7 @@
 | [stratamesh-core](https://github.com/StrataMesh-Laboratory/stratamesh-core) | Protocol core, workers, DAG, tip selection, docs |
 | [stratamesh-laboratory](https://github.com/StrataMesh-Laboratory/stratamesh-laboratory) | Charter, posture, research ladder |
 | [spencer-morais-node](https://github.com/StrataMesh-Laboratory/spencer-morais-node) | Reference Fog node registry |
-| [stratamesh-impact-fund](https://github.com/StrataMesh-Laboratory/stratamesh-impact-fund) | Impact Fund app · challenges · Sponsors rails |
+| [stratamesh-impact-fund](https://github.com/StrataMesh-Laboratory/stratamesh-impact-fund) | Contribution evidence · research challenges · funding subject to separately verified arrangements |
 
 **Do not** use [`amcmorais/stratamesh-core`](https://github.com/amcmorais/stratamesh-core) — it is **archived** (outdated personal path).
 
@@ -35,4 +35,4 @@ Unless noted otherwise, contributions are under the repository’s licence (MIT 
 
 ## Conduct
 
-Be precise, technical, and respectful. No harassment. Security-sensitive reports: prefer private contact to the operator (`geral@eni.calhegasmorais.pt`) before public issues when disclosure could harm the node.
+Be precise, technical, and respectful. No harassment. Security-sensitive reports: use private vulnerability reporting on GitHub where available, or request a private disclosure channel via Casa Spencer-Morais: [+351 308 800 218](tel:+351308800218); do not post exploit details publicly.

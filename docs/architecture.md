@@ -1,8 +1,10 @@
 # Architecture — StrataMesh Impact Fund
 
+> Non-commercial posture: this is historical or conditional design documentation. Payment and payout design is not an assertion that ISM is a legal beneficiary or a solicitation in its name. Existing funding obligations and registered arrangements remain unchanged. No financial or legal beneficiary is reassigned.
+
 ## Control sentence
 
-**GitHub is the evidence layer. The Fund is the interpretation, transparency and payment layer.**
+**GitHub is the evidence layer. The Fund is the interpretation and transparency layer; the historic payment design remains subject to verified beneficiary arrangements; it is not an ISM beneficiary designation.**
 
 ## Diagram
 

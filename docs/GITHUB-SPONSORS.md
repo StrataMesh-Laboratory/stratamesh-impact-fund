@@ -1,28 +1,12 @@
-# GitHub Sponsors — status
+# GitHub Sponsors — historical registration and institutional posture
 
-## Live
+> StrataMesh is a non-commercial laboratory project. ISM is the institutional operator designation in latent mode, not a legal person, trader or financial beneficiary. Personal or historical beneficiary registrations are not presented as ISM’s own financial solicitation; existing grants and obligations remain unchanged.
 
-| Account | Public? | URL |
-|---------|---------|-----|
-| `@amcmorais` | **Yes** (`isPublic: true`) | https://github.com/sponsors/amcmorais |
-| `StrataMesh-Laboratory` | **Pending staff approval** (`listing` exists, `isPublic: false`) | https://github.com/sponsors/StrataMesh-Laboratory |
+## Historical registration evidence
 
-## Legal umbrella
+| Account | Historical state |
+|---------|------------------|
+| `@amcmorais` | Existing personal Sponsors listing was public in the earlier recorded state. |
+| `StrataMesh-Laboratory` | Earlier record: staff approval pending; listing not public. |
 
-StrataMesh Laboratory is not a separate legal person. It operates **under AMCM ENI** (André Manuel Calhegas Morais — Empresário em Nome Individual).
-
-Organisation Sponsors therefore uses the **same payout / tax account data** as the personal `@amcmorais` Sponsors profile. That is intentional and correct for ENI structure — not a duplicate company.
-
-GitHub staff review org profiles even when banking matches an already-approved personal listing. Until `isPublic: true` on the org:
-
-- Prefer **https://github.com/sponsors/amcmorais** for grants
-- Or **https://node.spencer-morais.pt/pagamentos** (ENI EUR rail)
-- Fund API: `GET /api/v1/sponsors` → `organization.pending: true`
-
-When staff approves, GraphQL flips `isPublic` and the Fund prefers the org URL automatically. Then set:
-
-```yaml
-github: [amcmorais, StrataMesh-Laboratory]
-```
-
-in `.github/FUNDING.yml` across lab repos.
+The names above identify historical GitHub registrations only. No account, beneficiary, payout/tax data or financial instrument has been reassigned by this documentation. Do not treat the ISM designation as a financial beneficiary. Prior dated records are retained in Git history. Do not present former personal accounts as ISM’s own solicitation; existing verified funding obligations are not altered. Any future decision requires explicit approval and fresh validation of actual legal and beneficiary arrangements.
