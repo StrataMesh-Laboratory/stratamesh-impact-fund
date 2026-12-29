@@ -13,7 +13,7 @@ The Fund never stores raw IBAN/card numbers.
 |-------|--------|
 | GitHub | `@amcmorais` |
 | Method | `eni_pagamentos` |
-| Widget | https://calhegasmorais.pt/pagamentos |
+| Widget | https://node.spencer-morais.pt/pagamentos |
 | API | `POST /api/payment-intent` with `purpose: "donation"` |
 | Behaviour | Unique bank-transfer instruction; IBAN applied server-side, not indexed on the public page |
 
